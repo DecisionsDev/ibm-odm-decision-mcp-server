@@ -1,9 +1,4 @@
 #!/usr/bin/env bash
-if [[ -d /mcp-certs/tls-enabled ]]; then
-  SCHEME="https"
-else
-  SCHEME="http"
-fi
 if [[ "${CURL_OPTS}" != "-s -o /dev/null -w %{http_code}" ]]; then
     echo "Sending request to ${SCHEME}://localhost:${PORT}${MOUNT_PATH}"
 fi
