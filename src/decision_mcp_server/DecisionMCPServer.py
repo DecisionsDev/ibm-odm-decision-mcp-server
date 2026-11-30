@@ -73,6 +73,7 @@ class DecisionMCPServer:
         "LOG_LEVEL": False, "TRACES_DIR": False, "TRACE_ENABLE": False, "TRACE_MAXSIZE": False,
         "DEDICATED_RUNTIMES": False, "RUNNING_IN_POD": False,
         "TOOLS_REFRESH_PERIOD": False, "TOOLS_REFRESH_MIN_INTERVAL": False,
+        "SCHEME": False,
     }
 
     def __init__(self, console_credentials: Credentials, runtime_credentials: Credentials,
